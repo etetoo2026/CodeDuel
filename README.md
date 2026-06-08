@@ -7,7 +7,7 @@ Opens two side-by-side Monaco editors (like VS Code). Left panel is the problem 
 
 ## Quick Start
 ```bash
-git clone https://github.com/yourusername/CodeDuel
+git clone https://github.com/MrHassan2027/CodeDuel
 cd CodeDuel
 npm install
 npm run dev
